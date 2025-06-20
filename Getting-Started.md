@@ -19,6 +19,6 @@ Change any of the server settings to accommodate your gamemode needs.
 
 ## Building your image
 Make sure you have docker desktop installed, if not check [how to install docker desktop](https://docs.docker.com/desktop/) or any other installation method yourself. 
-Once installed open a terminal and head into the fork directory and build your docker image using `docker build --no-cache -t product-last-soul-frontend ./server && docker save product-last-soul-frontend -o product-last-soul-frontend.tar`. 
+Once installed open a terminal and head into the fork directory and build your docker image using `docker build --no-cache -t <your-repo-name> ./server && docker save <your-repo-name> -o <your-repo-name>.tar`. 
 Now transfer the tar file to a platform operator (contact through [Discord](https://discord.skywalx.com/) for further instructions).
 We will verify and upload your image onto the network.
