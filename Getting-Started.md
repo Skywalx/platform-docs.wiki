@@ -15,3 +15,4 @@ Once done, you will be able to change the visiblity of your fork to private. Thi
 Clone your fork, go into the server folder. In there the same structure holds as a normal purpur server. 
 Now drop your plugin jars including their configs into the plugins folder. 
 This will bake them into the docker image. 
+Change any of the server settings to accommodate your gamemode needs.
