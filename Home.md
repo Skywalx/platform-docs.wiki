@@ -6,3 +6,5 @@ In trade there is a profit sharing agreement required to enter the platform so w
 We also have published our internal libraries to be used free of charge for the community. 
 We hope to release as many projects to the public so we can make it as community driven as possible.  
 
+# How to deploy your game on our platform
+Head over to our [Getting Started](https://github.com/Skywalx/platform-docs/wiki/Getting-Started) guide
