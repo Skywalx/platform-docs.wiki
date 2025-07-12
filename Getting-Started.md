@@ -1,5 +1,7 @@
 # Getting Started with Skywalx Platform
 
+> **Note**: This is an evolving document. We're actively working on simplifying this process even further. Check back regularly for updates!
+
 Welcome! Getting your game onto Skywalx is straightforward. Here's how:
 
 ## Step 1: Fork Our Template
@@ -43,7 +45,7 @@ Before submitting for deployment, ensure your game runs properly:
 ## Step 6: Request Deployment
 
 1. Join our [Discord](https://discord.skywalx.com/)
-2. Go to `#deployment-requests`
+2. Contact any Skywalx developer directly
 3. Provide:
    - Your repository URL
    - Game name and description
@@ -67,8 +69,8 @@ Once you've granted access and submitted your request:
 ## Need Help?
 
 - Check our [Troubleshooting Guide](Troubleshooting-Guide)
-- Ask in Discord `#dev-support`
-- Review working examples in our Discord
+- Contact a Skywalx developer in Discord
+- Review working examples shared by other developers
 
 ---
 
